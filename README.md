@@ -2,24 +2,12 @@
 
 Just personal burp suite plugins i use for bug bounty
 
-## Sitemap Search
+## most used
+- Sitemap search is the best one
+- SQLiTester.jar is good for basic SQLi tests.
 
-- Search your sitemap.
-- Search between request, response or both.
 
-## intruder 
-- Very basic intruder needs UI work
-- Updated UI much cleaner: 2026-10-09
-- Updated settings: added tons of new settings
-- Updated screenshot: added screenshot.
+## Notes
+- Will post any new plugins i use as i use them.
+- Some of them i don't use anymore like access_control.py and burp_js_harvestor.
 
-### INFO:
-To use the screenshot set a path and download chromium: sudo apt install chromium.
-Then set path in the settings to /usr/bin/chromium.
-
-## Exporter 
-- Easily export and import your sitemap.
-- Saves highlights also.
-
-## JS Harvestor 
-- Easily export lazy loaded JS, chunked JS external JS related to domain into a zip file.
